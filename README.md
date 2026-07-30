@@ -33,7 +33,7 @@ There are no specific installation steps required for this project. Simply downl
 
 ## Authors
 
-- **[Harshal Kamble]** - Initial work - [https://github.com/Harshalk2002)
+- **[Vedant Gaikwad]** - Initial work - https://github.com/VedantGaikwad28
 
 
 ## Acknowledgments
